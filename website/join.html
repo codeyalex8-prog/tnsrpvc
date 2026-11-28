@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join Server · Tennessee State Roleplay</title>
+<meta name="description" content="Join the Tennessee State Roleplay Discord server.">
+<meta name="theme-color" content="#060a13">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-page="">
+<div id="site-header"></div>
+<main id="main">
+<div class="maint"><div class="container" style="display:grid;place-items:center">
+  <div class="maint-card reveal">
+    <img src="assets/img/logo-720.png" width="150" height="141" alt="Tennessee State Roleplay logo" style="margin:0 auto 18px;filter:drop-shadow(0 10px 30px rgba(59,130,246,.4))">
+    <span class="pill pill--blue pill--live" id="joinStatus">Invite coming soon</span>
+    <h1>Join the community</h1>
+    <p id="joinText">Our public Discord invite hasn't been added to the website yet. Please check back shortly, or use an invite shared by a member of staff.</p>
+    <div class="btn-row"><a class="btn btn-primary" href="index.html"><i data-icon="left"></i> Return home</a><a class="btn btn-ghost" href="faq.html"><i data-icon="help"></i> Read the FAQ</a></div>
+  </div></div></div>
+<script>
+  window.addEventListener("load", function () {
+    var inv = window.TSRP_CONFIG && window.TSRP_CONFIG.discordInvite;
+    if (inv) {
+      document.getElementById("joinStatus").textContent = "Redirecting";
+      document.getElementById("joinText").textContent = "Taking you to our Discord server…";
+      location.replace(inv);
+    }
+  });
+</script>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/components.js"></script>
+<script src="assets/js/effects.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/auth.js"></script>
+</body>
+</html>

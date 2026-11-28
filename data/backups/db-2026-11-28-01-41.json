@@ -1,0 +1,60 @@
+{
+  "counters": {},
+  "tickets": {},
+  "warnings": {},
+  "cases": 0,
+  "session": null,
+  "live": {
+    "channelId": "1575954071439810700",
+    "messageId": "1576050095223218416"
+  },
+  "links": {},
+  "queue": [],
+  "claims": {},
+  "settings": {
+    "aiState": {
+      "provider": "auto",
+      "limit": 1500,
+      "day": "2026-11-28",
+      "calls": 25,
+      "errors": 0,
+      "total": 25,
+      "lastError": "",
+      "lastEngine": ""
+    },
+    "emojiLabels": {
+      "1571979657581039847": "970263membericon (favorited video icon)",
+      "1571979659430862970": "120850shareicon (share icon)",
+      "1571979663914311851": "132445merchicon (t-shirt)",
+      "1571979665617195068": "166764gifticon (wrapped gift)",
+      "1571979667211288586": "175869pcicon (desktop computer)",
+      "1571979668909981777": "195368membericon (user profile icon)",
+      "1571979670810009620": "205764trainicon (train icon)",
+      "1571979672219033732": "224386subscribericon (star)",
+      "1571979673829642420": "227511announcementicon (megaphone)",
+      "1571979675545239603": "258972crownicon (white crown icon)",
+      "1571979676862259401": "329403donationicon (dollar sign)",
+      "1571979686412820591": "342218followicon (add user icon)",
+      "1571979688879071404": "372300bitsicon (crystal gem shape)",
+      "1571979691663822868": "398900rulesicon (gavel)",
+      "1571979695015338106": "403302supportericon (heart pennant banner)",
+      "1571979696885858475": "415761superchaticon (money speech bubble)",
+      "1571979699037536317": "459391scheduleicon",
+      "1571979701474300096": "480426specicon",
+      "1571979715051528374": "501274rekticon (flask with headphones)",
+      "1571979716880244776": "540554moderatoricon",
+      "1571979718431866950": "654825twittericon",
+      "1571979720642527384": "660387notificationicon",
+      "1571979723427287202": "699570socialsicon",
+      "1571979725495078992": "793168supersubscribericon (sparkles)"
+    }
+  },
+  "vote": null,
+  "panels": {},
+  "history": {},
+  "security": {},
+  "jailed": {},
+  "strikes": {},
+  "tempbans": {},
+  "giveaways": {}
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feedback · Tennessee State Roleplay</title>
+<meta name="description" content="Report a bug or suggest an idea for Tennessee State Roleplay.">
+<meta name="theme-color" content="#060a13">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-page="feedback">
+<div id="site-header"></div>
+<main id="main">
+<section class="page-head container reveal">
+  <span class="eyebrow">Feedback</span>
+  <h1>Help us improve</h1>
+  <p>Found a problem or have an idea? Tell us. Every report is read by the team.</p>
+</section>
+<section class="section" style="padding-top:20px">
+ <div class="container feedback-grid">
+  <form class="card form-card reveal" data-preview-form aria-labelledby="bugTitle">
+    <header><span class="icon-tile"><i data-icon="bug"></i></span><div><h2 id="bugTitle">Report a Bug</h2><p>Something broken? Let us know what happened.</p></div></header>
+    <div class="field"><label for="bugType">Problem type<i>*</i></label>
+      <select class="select" id="bugType" required><option value="">Select a problem type</option><option value="Website">Website</option><option value="Discord bot">Discord bot</option><option value="CAD system">CAD system</option><option value="In-game">In-game</option><option value="Marketplace">Marketplace</option><option value="Other">Other</option></select><span class="err">Please choose a problem type.</span></div>
+    <div class="field"><label for="bugTitleIn">Title<i>*</i></label>
+      <input class="input" id="bugTitleIn" type="text" maxlength="100" placeholder="Short summary of the problem" required><span class="err">Please add a short title.</span></div>
+    <div class="field"><label for="bugWhere">Where did it happen?<i>*</i></label>
+      <input class="input" id="bugWhere" type="text" maxlength="120" placeholder="Page, command or channel" required><span class="err">Tell us where this happened.</span></div>
+    <div class="field"><label for="bugDesc">What happened?<i>*</i></label>
+      <textarea class="textarea" id="bugDesc" maxlength="2000" placeholder="What did you expect, and what happened instead? Include steps to reproduce if you can." required></textarea><span class="err">Please describe the problem.</span></div>
+    <div class="field"><span class="label">Screenshots<span class="hint">Optional · up to 4 images, 5 MB each</span></span>
+      <div class="dropzone" tabindex="0" role="button" aria-label="Upload screenshots"><i data-icon="upload"></i><strong>Click to upload or drag &amp; drop</strong><span>PNG, JPG or GIF</span><input type="file" accept="image/*" multiple></div>
+      <div class="file-list"></div></div>
+    <button class="btn btn-primary btn-block" type="submit"><i data-icon="bug"></i> Submit Bug Report</button>
+    <p class="form-note"><i data-icon="info"></i><span>Preview only. This form is not connected to a backend yet, so nothing is stored or sent.</span></p>
+  </form>
+
+  <form class="card form-card reveal" style="--d:.08s" data-preview-form aria-labelledby="sugTitle">
+    <header><span class="icon-tile"><i data-icon="bulb"></i></span><div><h2 id="sugTitle">Suggest Something</h2><p>Got an idea to make the community better?</p></div></header>
+    <div class="field"><label for="sugTitleIn">Suggestion title<i>*</i></label>
+      <input class="input" id="sugTitleIn" type="text" maxlength="100" placeholder="Give your idea a short name" required><span class="err">Please add a title.</span></div>
+    <div class="field"><label for="sugCat">Category<i>*</i></label>
+      <select class="select" id="sugCat" required><option value="">Select a category</option><option value="Website">Website</option><option value="Discord server">Discord server</option><option value="Departments">Departments</option><option value="CAD system">CAD system</option><option value="Events">Events</option><option value="Marketplace">Marketplace</option><option value="Other">Other</option></select><span class="err">Please choose a category.</span></div>
+    <div class="field"><label for="sugDesc">Describe your suggestion<i>*</i></label>
+      <textarea class="textarea" id="sugDesc" maxlength="2000" style="min-height:196px" placeholder="Explain your idea and how it would help the community." required></textarea><span class="err">Please describe your suggestion.</span></div>
+    <div class="field"><span class="label">Picture<span class="hint">Optional · up to 4 images, 5 MB each</span></span>
+      <div class="dropzone" tabindex="0" role="button" aria-label="Upload a picture"><i data-icon="image"></i><strong>Click to upload or drag &amp; drop</strong><span>PNG, JPG or GIF</span><input type="file" accept="image/*" multiple></div>
+      <div class="file-list"></div></div>
+    <button class="btn btn-primary btn-block" type="submit"><i data-icon="bulb"></i> Submit Suggestion</button>
+    <p class="form-note"><i data-icon="info"></i><span>Preview only. This form is not connected to a backend yet, so nothing is stored or sent.</span></p>
+  </form>
+ </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/components.js"></script>
+<script src="assets/js/effects.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/auth.js"></script>
+</body>
+</html>

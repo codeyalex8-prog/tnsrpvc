@@ -1,0 +1,145 @@
+/* ==========================================================================
+   TSRP · base.css — design tokens, reset, typography, layout, buttons
+   ========================================================================== */
+:root {
+  --bg: #060a13;
+  --bg-2: #0a1020;
+  --card: #0c1322;
+  --card-2: #111b30;
+  --line: rgba(148, 180, 255, 0.1);
+  --line-2: rgba(148, 180, 255, 0.2);
+  --text: #e9effd;
+  --muted: #93a0bf;
+  --dim: #66728f;
+
+  --blue: #3b82f6;
+  --blue-deep: #2563eb;
+  --blue-2: #6aa8ff;
+  --ice: #cfe4ff;
+  --gold: #ffd27a;
+  --green: #34d399;
+  --red: #f87171;
+  --amber: #fbbf24;
+
+  --radius: 18px;
+  --radius-sm: 12px;
+  --container: 1200px;
+  --header-h: 76px;
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  --font-head: "Sora", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header-h) + 20px); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Fixed ambient lighting behind everything */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(900px 520px at 85% -8%, rgba(59, 130, 246, 0.14), transparent 60%),
+    radial-gradient(700px 480px at -5% 30%, rgba(37, 99, 235, 0.09), transparent 60%),
+    radial-gradient(800px 500px at 60% 110%, rgba(52, 211, 153, 0.05), transparent 60%),
+    linear-gradient(180deg, #060a13 0%, #070c18 100%);
+}
+
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+ul { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3, h4, p { margin: 0; }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-head);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+:focus-visible { outline: 2px solid var(--blue-2); outline-offset: 3px; border-radius: 8px; }
+::selection { background: rgba(59, 130, 246, 0.4); }
+
+.container { width: min(var(--container), 100% - 40px); margin-inline: auto; }
+.section { padding: 84px 0; position: relative; }
+.section--tight { padding: 56px 0; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+.icon { width: 1.25em; height: 1.25em; flex: none; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+i[data-icon] { display: contents; font-style: normal; }
+.icon--fill { fill: currentColor; stroke: none; }
+
+/* Snow canvas (behind content, above ambient background) */
+#snow { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+
+/* ---------- Section headings ---------- */
+.section-head { max-width: 640px; margin-bottom: 44px; }
+.section-head--center { margin-inline: auto; text-align: center; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--blue-2); margin-bottom: 14px;
+}
+.eyebrow::before { content: ""; width: 18px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--blue), transparent); }
+.section-head--center .eyebrow::after { content: ""; width: 18px; height: 2px; border-radius: 2px; background: linear-gradient(270deg, var(--blue), transparent); }
+.section-head h2 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); margin-bottom: 14px; }
+.section-head p { color: var(--muted); font-size: 1.05rem; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  --h: 46px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  height: var(--h); padding: 0 24px;
+  border-radius: 999px; border: 1px solid transparent;
+  font-weight: 600; font-size: 0.95rem; line-height: 1; white-space: nowrap;
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), background 0.25s, border-color 0.25s, color 0.25s;
+}
+.btn .icon { width: 1.1em; height: 1.1em; }
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(0); }
+
+.btn-primary {
+  color: #fff;
+  background: linear-gradient(180deg, #4b8dff 0%, #2f6df0 100%);
+  box-shadow: 0 8px 24px -8px rgba(59, 130, 246, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+.btn-primary:hover { box-shadow: 0 12px 30px -8px rgba(59, 130, 246, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.3); }
+
+.btn-ghost { background: rgba(255, 255, 255, 0.04); border-color: var(--line-2); color: var(--text); }
+.btn-ghost:hover { background: rgba(255, 255, 255, 0.08); border-color: rgba(148, 180, 255, 0.35); }
+
+.btn-soft { background: rgba(59, 130, 246, 0.12); border-color: rgba(59, 130, 246, 0.28); color: var(--ice); }
+.btn-soft:hover { background: rgba(59, 130, 246, 0.2); }
+
+.btn-sm { --h: 38px; padding: 0 18px; font-size: 0.88rem; }
+.btn-lg { --h: 54px; padding: 0 32px; font-size: 1rem; }
+.btn-block { width: 100%; }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: 0.5; pointer-events: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}

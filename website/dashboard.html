@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · Tennessee State Roleplay</title>
+<meta name="description" content="Your Tennessee State Roleplay community dashboard.">
+<meta name="theme-color" content="#060a13">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-page="dashboard">
+<div id="site-header"></div>
+<main id="main">
+<div class="container">
+ <div class="dash">
+  <aside class="card dash-side">
+    <div class="side-profile"><span class="avatar" id="sideAvatar"><i data-icon="user"></i></span><div><b id="sideName">Guest</b><small id="sideSub">Not signed in</small></div></div>
+    <nav class="side-nav" aria-label="Dashboard">
+      <a href="#overview" class="active"><i data-icon="dashboard"></i> Overview</a>
+      <a href="#account"><i data-icon="user"></i> Account</a>
+      <a href="#quick"><i data-icon="star"></i> Quick Access</a>
+      <a href="#applications"><i data-icon="file"></i> Applications</a>
+      <a href="#departments"><i data-icon="shield"></i> Departments</a>
+      <a href="#settings"><i data-icon="sliders"></i> Settings</a>
+    </nav>
+  </aside>
+
+  <div class="dash-main">
+    <div class="preview-banner" id="overview"><i data-icon="info"></i> <span id="bannerText"><b>Not signed in.</b> Sign in with Discord to save your profile. Roblox, applications and department data aren't connected yet, so values shown as “—” or “Sample” are placeholders.</span></div>
+
+    <section class="dash-section" id="account">
+      <div class="card profile-card reveal">
+        <span class="avatar" id="profAvatar"><i data-icon="user"></i></span>
+        <div class="grow">
+          <h3 id="profName">Guest</h3>
+          <p class="meta" id="profMeta">Sign in with Discord to save your profile and settings.</p>
+          <div class="badges"><span class="pill pill--amber" id="profPill">Not signed in</span></div>
+        </div>
+        <a class="btn btn-primary" id="signinBtn" href="/auth/login" data-auth-login><i data-icon="discord"></i> Sign in with Discord</a>
+        <button class="btn btn-ghost" id="signoutBtn" type="button" hidden>Sign out</button>
+      </div>
+      <div class="grid-2" style="margin-top:18px">
+        <div class="card reveal">
+          <h3 class="card-title">Account information</h3><p class="card-sub">Details from your linked accounts.</p>
+          <div class="info-list">
+            <div class="info-row"><span>Discord username</span><b id="accDiscord">—</b></div>
+            <div class="info-row"><span>Roblox username</span><b>—</b></div>
+            <div class="info-row"><span>Member since</span><b id="accSince">—</b></div>
+            <div class="info-row"><span>Verification</span><span class="pill pill--amber">Not linked</span></div>
+          </div>
+        </div>
+        <div class="card reveal" style="--d:.07s">
+          <h3 class="card-title">Discord connection</h3><p class="card-sub">Link your account to unlock the dashboard.</p>
+          <div class="connect-box"><span class="icon-tile"><i data-icon="discord"></i></span><div><b>Discord</b><small id="connSmall">Not connected</small></div><span class="pill pill--red" id="connPill" style="margin-left:auto">Offline</span></div>
+          <a class="btn btn-ghost btn-block" id="connBtn" href="/auth/login" data-auth-login><i data-icon="link"></i> Connect Discord</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="dash-section" id="quick">
+      <h2>Quick access</h2>
+      <div class="grid-4">
+        <a class="card card--hover quick" href="cad.html"><span class="icon-tile"><i data-icon="terminal"></i></span><h3>CAD</h3><p>Dispatch and records system.</p><span class="go">Open <i data-icon="right"></i></span></a>
+        <a class="card card--hover quick" href="marketplace.html"><span class="icon-tile"><i data-icon="bag"></i></span><h3>Marketplace</h3><p>Community perks and items.</p><span class="go">Open <i data-icon="right"></i></span></a>
+        <a class="card card--hover quick" href="applications.html"><span class="icon-tile"><i data-icon="file"></i></span><h3>Applications</h3><p>Apply to departments and staff.</p><span class="go">Open <i data-icon="right"></i></span></a>
+        <a class="card card--hover quick" href="maintenance.html?f=support"><span class="icon-tile"><i data-icon="headset"></i></span><h3>Support</h3><p>Get help from our team.</p><span class="go">Open <i data-icon="right"></i></span></a>
+      </div>
+    </section>
+
+    <section class="dash-section" id="applications">
+      <h2>Your applications</h2>
+      <div class="card reveal">
+        <span class="sample-tag">Sample</span>
+        <div class="table-wrap"><table class="tbl">
+          <thead><tr><th>Application</th><th>Department</th><th>Submitted</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Department application</td><td>Law Enforcement</td><td>—</td><td><span class="pill pill--amber">Sample · Pending</span></td></tr>
+            <tr><td>Department application</td><td>Fire &amp; EMS</td><td>—</td><td><span class="pill pill--green">Sample · Accepted</span></td></tr>
+            <tr><td>Media Team application</td><td>Media Team</td><td>—</td><td><span class="pill pill--none">Sample · Draft</span></td></tr>
+          </tbody></table></div>
+        <div style="margin-top:20px"><a class="btn btn-soft btn-sm" href="applications.html"><i data-icon="file"></i> Go to Applications</a></div>
+      </div>
+    </section>
+
+    <section class="dash-section" id="departments">
+      <h2>Department information</h2>
+      <div class="grid-2">
+        <div class="card reveal">
+          <h3 class="card-title">Your department</h3><p class="card-sub">Where you currently serve.</p>
+          <div class="info-list">
+            <div class="info-row"><span>Department</span><b>—</b></div>
+            <div class="info-row"><span>Rank</span><b>—</b></div>
+            <div class="info-row"><span>Callsign</span><b>—</b></div>
+          </div>
+        </div>
+        <div class="card reveal" style="--d:.07s">
+          <h3 class="card-title">Explore departments</h3><p class="card-sub">Not in a department yet? See what's available.</p>
+          <p style="color:var(--muted);font-size:.92rem;margin-bottom:20px">Browse each department, check requirements and apply when you're ready.</p>
+          <a class="btn btn-primary btn-sm" href="departments.html"><i data-icon="shield"></i> Browse Departments</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="dash-section" id="settings">
+      <h2>Account settings</h2>
+      <div class="card reveal">
+        <p class="card-sub" style="margin-bottom:6px" id="settingsNote">Sign in with Discord to change and save your settings.</p>
+        <div class="setting"><div><b>Application updates</b><small>Be notified when an application changes status.</small></div><label class="switch"><input type="checkbox" disabled data-setting="applicationUpdates" aria-label="Application updates"><span></span></label></div>
+        <div class="setting"><div><b>Event announcements</b><small>Hear about community events and giveaways.</small></div><label class="switch"><input type="checkbox" disabled data-setting="eventAnnouncements" aria-label="Event announcements"><span></span></label></div>
+        <div class="setting"><div><b>Show Roblox username on profile</b><small>Control what other members can see.</small></div><label class="switch"><input type="checkbox" disabled data-setting="showRoblox" aria-label="Show Roblox username"><span></span></label></div>
+      </div>
+    </section>
+  </div>
+ </div>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/components.js"></script>
+<script src="assets/js/effects.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/auth.js"></script>
+</body>
+</html>

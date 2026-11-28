@@ -1,0 +1,9 @@
+{
+  "name": "tsrp-bot",
+  "version": "1.0.0",
+  "description": "Tennessee State Roleplay - Components V2 operations bot",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js", "web": "node website/server.js" },
+  "dependencies": { "discord.js": "^14.22.1", "dotenv": "^16.4.5", "pngjs": "^7.0.0" },
+  "engines": { "node": ">=18.17" }
+}
